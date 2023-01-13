@@ -1,1 +1,1 @@
-[[1.Account setup]]
+[[1.Account Set Up]]
