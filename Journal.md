@@ -2,4 +2,5 @@
 [[2.RPrep]] <br>
 [[3.Bioinfo Basics]] <br>
 [[4.Docker]] <br>
-[[Assignment #1]]
+[[Assignment #1]] <br>
+[[KEGG annotation resource]]
