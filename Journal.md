@@ -3,4 +3,4 @@
 [[3.Bioinfo Basics]] <br>
 [[4.Docker]] <br>
 [[Assignment #1]] <br>
-[[KEGG annotation resource]]
+[[Annotation Resource KEGG]]
