@@ -1,5 +1,15 @@
 ## Kyoto Encyclopedia of Genes and Genomes (KEGG)
 
+---
+
+**Objective**: Find an annotation data set for human genes and its related information
+
+**Time estimated:** 2 h; **taken** 3 h;
+
+**Date started:** 2023-2-21 ; **completed**: 2023-2-27
+
+---
+
 **1. What sort of data is it? What sort of information does it offer us?**
 
 - [KEGG](https://www.genome.jp/kegg/) is a standardized database resource for understanding high-level functions and utilities of the biological system, such as the cell, the organism and the ecosystem, from genomic and molecular-level information. It is a valuable resource for researchers to understand the functions and interactions of genes and proteins in different biological systems that is curated using combination of computational methods and manual curation.
