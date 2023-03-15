@@ -70,7 +70,7 @@
     ```
     
 - First inspect in multiple databases with package **gprofiler2**
-- Use GO:BP as we used in the gprofiler assignment with the same reason
+- Use GO:BP as we used in the [[G:Profiler]] with the same reason
 - Visualize top pathways with `geom_point()` , also include precision and p-values using colors
 - Combine the lists
 - Search for the relationship using NCBI and UofT library using the names of the pathways and aging. Quickly screen through the abstract and discussion of the papers and find supporting evidences of the interelationship.
