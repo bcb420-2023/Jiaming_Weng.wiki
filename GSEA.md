@@ -74,7 +74,7 @@ Solution: Scroll right for basic fields, show
         2. How many genes in its leading edge?
             - 79 genes in its leading edge.
         3. What is the top gene associated with this geneset.
-            - Top gene is [PROCR](https://ensembl.org/Search/Results?q=PROCR)
+            - Top gene is [PROCR](https://ensembl.org/Search/Results?q=PROCR).
 
 **Summary**: GSEA account for all signals instead of the top differentiated ones, the negative and positive values account for different ovarian cancer subtypes and will be detected as phenotypes automatically.
 
