@@ -82,4 +82,4 @@ Solution: Scroll right for basic fields, show
 **References:**
 
 Mootha, V. K., Lindgren, C. M., Eriksson, K. F., Subramanian, A., Sihag, S., Lehar, J., Puigserver, P., Carlsson, E., Ridderstrale, M., Laurila, E.*, et al.*
- (2003). [PGC-1alpha-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes](http://www.nature.com/ng/journal/v34/n3/abs/ng1180.html). ****Nat Genet *34*, 267-273.
+ (2003). [PGC-1alpha-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes](http://www.nature.com/ng/journal/v34/n3/abs/ng1180.html). Nat Genet *34*, 267-273.
