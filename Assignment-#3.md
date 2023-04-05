@@ -39,7 +39,7 @@
 3. GSEA
     - We used the default parameters, limit the geneset size within the range of 15 and 200 to ensure that the results has both specificity and generality, then run the test.
     
-    ![GSEA result](figs/GSEA.png)
+    ![GSEA result](./figs/GSEA.png)
     
 
 > ⚠️It is notable that 0 gene sets are significant at FDR < 25% for the enrichment for the phenotype group: aged, while 754 gene sets are significantly enriched at FDR < 25% for the young group.
